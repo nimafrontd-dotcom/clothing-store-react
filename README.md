@@ -21,4 +21,9 @@
   
 ---
 
----##[🔗 Live Demo](https://nimafrontd-dotcom.github.io/clothing-store-react/)
+##[🔗 Live Demo](https://nimafrontd-dotcom.github.io/clothing-store-react/)
+
+---
+
+## Screenshot
+![Screenshot](https://github.com/user-attachments/assets/ceae7e08-da82-417b-8bbf-ec36d7bdbb4d)
