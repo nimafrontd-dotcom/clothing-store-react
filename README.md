@@ -26,4 +26,4 @@
 ---
 
 ## Screenshot
-![Screenshot](https://github.com/user-attachments/assets/ceae7e08-da82-417b-8bbf-ec36d7bdbb4d)
+![Screenshot](https://github.com/user-attachments/assets/8205c04d-210d-47d8-8593-40dd6cc90577)
